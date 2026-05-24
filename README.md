@@ -3,18 +3,6 @@ This is an interactive Power BI dashboard transforming 21 years of NSE stock dat
 
 ---
 
-## 📊 Dashboard Preview
-
-![Overview Dashboard](screenshots/overview.png)
-
-![Reliance Dashboard](screenshots/reliance.png)
-
-![Infosys Dashboard](screenshots/infosys.png)
-
-![TCS Dashboard](screenshots/tcs.png)
-
----
-
 ## ✨ Features
 
 - Interactive multi-page Power BI dashboard
